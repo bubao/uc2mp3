@@ -22,14 +22,20 @@
   "author": "bubao",
   "type": "commonjs",
   "main": "index.js",
+  "types": "index.d.ts",
+  "bin": {
+    "uc2mp3": "bin/uc2mp3.js"
+  },
   "files": [
     "index.js",
+    "index.d.ts",
+    "bin",
     "LICENSE"
   ],
   "engines": {
-    "node": ">=16"
+    "node": ">=24"
   },
   "scripts": {
-    "test": "node --test test/index.js"
+    "test": "node --test test/index.js test/cli.test.js"
   }
 }
