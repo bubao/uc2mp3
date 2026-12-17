@@ -1,0 +1,35 @@
+{
+  "name": "uc2mp3",
+  "version": "1.0.0",
+  "description": "Decode NetEase Cloud Music .uc! cache files into mp3 by XORing each byte with 0xA3.",
+  "keywords": [
+    "netease-cloud-music",
+    "uc!",
+    "cache",
+    "mp3",
+    "decode",
+    "xor"
+  ],
+  "homepage": "https://github.com/bubao/uc2mp3#readme",
+  "bugs": {
+    "url": "https://github.com/bubao/uc2mp3/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bubao/uc2mp3.git"
+  },
+  "license": "MIT",
+  "author": "bubao",
+  "type": "commonjs",
+  "main": "index.js",
+  "files": [
+    "index.js",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=16"
+  },
+  "scripts": {
+    "test": "node --test test/index.js"
+  }
+}
